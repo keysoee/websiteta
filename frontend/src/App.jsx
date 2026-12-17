@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { AlertTriangle, ArrowRight, BarChart3, BriefcaseBusiness, CheckCircle2, ChevronDown, Code2, Database, ExternalLink, Eye, FileText, Filter, Info, Instagram, LoaderCircle, MapPin, Menu, Pencil, Plus, Search, ServerCog, ShieldCheck, SlidersHorizontal, Trash2, UploadCloud, UserRound, Users, X, Youtube } from 'lucide-react'
 import logo from './FotoprodiSif.png'
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+const API = import.meta.env.VITE_API_URL || ''
 const AUTH_STORAGE_KEY = 'skillmatch-auth'
 const ADMIN_MENU_ITEMS = [
   { id: 'dashboard', label: 'Ringkasan Dashboard', icon: BarChart3 },
